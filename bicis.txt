@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html>
+ <head>
+	<meta charset="utf-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	 <title>Bicicletas</title>
+		<link rel="stylesheet" type="text/css" href="CSS/header.css">
+		<link rel="stylesheet" type="text/css" href="CSS/footer.css">
+		<link rel="stylesheet" type="text/css" href="CSS/bicis.css"/>
+		<link rel="icon"  href="img2/icono2.png" type="image/png"/>	  
+	  
+ </head>
+ <body>
+	<div class="container">
+		<header>
+				<div class="logo">
+					<img src="img2/icono2 - copia.png" alt="Logo de la empresa"><h5>EcoDrive</h5>
+				</div>
+				<nav> 
+					<ul>
+						<li><a href="inicio.html">Inicio</a></li>
+						<li><a href="principal.html">Accesorios</a></li>
+						<li><a href="coches.html">Coches</a></li>
+						<li><a href="patineta.html">Patinetes</a></li>
+						<li><a href="motos.html">Motos</a></li>
+					</ul>
+				</nav>
+				<div class="formulario">
+					<div class="boton-contaimer">
+							<a href="formulario.html" class="boton"> Más info.</a>		
+					</div>
+				</div>
+		</header>
+		
+			<div class="posicion-1">
+				<aside>
+					<div class="especificaciones">
+						<h2>E-MTB 29</h2><br/><p>*Cuadro de aluminio 6061
+							*Motor Brushless 250W 55Nm
+							*Batería de Litio 48V 13Ah (624Wh)
+							*Batería totalmente integrada y extraíble
+							*Transmisión Shimano Altus 24 velocidades
+							*Cambio trasero Shimano RD-M310
+							*Desviador Shimano FD-M310
+							*Mandos de cambio Shimano SL-ML315
+							*Frenos de disco hidráulicos (del. 180mm / tras. 160mm)
+							*Horquilla Suntour XCM con bloqueo - 100mm de recorrido </p>
+						<br/>
+						<p>Pantalla de última generación que indica:
+						Indicador nivel de asistencia al pedaleo con 5 niveles
+						Indicador velocidad actual, media y máxima
+						Distancia total y parcial
+						Tiempo de uso
+						Capacidad de la batería
+						Bielas de aluminio
+
+						Potencia de aluminio
+
+						Ruedas de 29"
+
+						Llantas Xtream en alumnio de doble pared
+
+						Neumático Kenda 29x2.20
+
+						Tija de aluminio telescópica doble con ajuste rápido
+
+						Manetas con diseño ergonómico
+
+						Manillar sobredimensionado 700mm
+
+						Autonomia de hasta 120 km - En modo eco
+
+						Timbre</p><br/><br/><br/>
+						
+						<div class="botones-contaimer">
+							<a href="https://youtu.be/r-0T99MI6IQ?si=hG6jOSth1szPj9yl" target="_blank" class="boton">Video</a>
+							<a href="https://momabikes.com/products/bicicleta-electrica-mtb-29" target="_blank" class="boton">La quiero</a>
+						</div>
+					</div>
+				</aside>
+				<section>
+					<div class="carrusel">
+						<div class="contenedor">
+							<div class="datos">
+								<img src="img2/logomoma.png" alt="imagen"><h3>E-MTB 29</h3>
+							</div>
+						</div>
+						<div class="imagenes">
+							<img src="img2/mtb291.png" alt="image1">
+							<img src="img2/mtb292.png" alt="image2">
+							<img src="img2/mtb293.png" alt="image3">
+							<img src="img2/mtb294.png" alt="image4">
+						</div>
+					</div>
+				</section>
+			</div>
+			<div class="posicion-2">
+					<aside>
+						<div class="especificaciones">
+							<h2>E-FAT 20 PRO</h2> <p>Batería integrada y extraíble de 48V 15Ah (720Wh)
+
+							Motor Brushless 250W 70Nm
+
+							Cambio trasero Shimano RD-TX800 8 velocidades
+
+							Mando de cambio Shimano SL-ML315
+
+							Monoplato 52T
+
+							Frenos de disco hidráulicos (del. 180mm / tras. 160mm)
+
+							Bielas de aluminio
+
+							5 niveles de asistencia
+
+							Display LCD:
+
+							Capacidad de la batería
+							Nivel de asistencia
+							Velocidad
+							Distancia parcial
+							Distancia total
+							Tiempo de utilización
+							Doble suspensión
+
+							Horquilla con suspensión -recorrido de 75mm
+
+							Amortiguador trasero KS
+
+							Manillar plegable
+
+							Pedales plegables
+
+							Ruedas de 20"
+
+							Llantas de aluminio
+
+							Neumáticos Kenda 20x4.0
+
+							Asiento ergonómico
+
+							Luces delantera y trasera de led
+
+							Puños “softs” para un mejor agarre
+
+							Dimensiones plegada 100x80x50cm
+
+							Tiempo de carga 4h
+
+							Autonomía de hasta 100/120km</p>
+							<br/>
+							<br/><br/><br/> 
+						
+							
+							
+							<div class="botones-contaimer">
+								<a href="https://youtu.be/8mVeTQXVl7g?si=jxOXmLP6PbfAgAM9" target="_blank" class="boton">Video</a>
+								<a href="https://momabikes.com/products/bicicleta-electrica-plegable-e-fat-20-pro" target="_blank" class="boton">La quiero</a>
+							</div>
+						</div>
+					</aside>
+				<section>
+					<div class="carrusel">
+						<div class="contenedor">
+							<div class="datos">
+								<img src="img2/logomoma.png" alt="imagen"><h3>E-FAT 20 PRO</h3>
+							</div>
+						</div>
+						<div class="imagenes">
+							<img src="img2/fat201.png" alt="image1">
+							<img src="img2/fat202.png" alt="image2">
+							<img src="img2/fat203.png" alt="image3">
+							<img src="img2/fat204.png" alt="image4">
+						</div>
+					</div>
+				</section>
+			</div>
+			<div class="posicion-3">
+				<aside>
+					<div class="especificaciones">
+						<h2>BOOSTER EASY</h2>
+						<p>La BOOSTER Easy viene totalmente equipada 
+						con magníficas prestaciones, 
+						entre las que se incluye un estilo contemporáneo, 
+						una instrumentación ligera y una iluminación LED 
+						compacta para poder usarla a cualquier hora del día. 
+						Tiene el centro de gravedad bajo, lo que te permite 
+						disfrutar de agilidad con una estabilidad que da confianza. 
+						Tiene un portaequipajes trasero y la opción de colocar 
+						cestas y bolsas interiores.por lo que es funcional 
+						además de divertida.
+						La asistencia al pedaleo instantánea se consigue 
+						gracias a una unidad motriz Yamaha PWseries-S2 
+						de primera calidad que proporciona una sensación 
+						de conducción totalmente natural, mientras que 
+						la batería Yamaha de 630 Wh y 36 voltios te permite 
+						alcanzar una velocidad máxima asistida de 25 km/h 
+						y una autonomía de hasta 120 km.* Y, con la comodidad 
+						de realizar el pedido online a través del omnicanal de Yamaha, 
+						podrías estar a un solo clic de tu nueva eBike BOOSTER Easy. 
+						*Con la batería totalmente cargada, 
+						según el modo de funcionamiento.</p>
+						<br/>
+						
+						<br/><br/><br/>
+						
+						<div class="botones-contaimer">
+							<a href="https://youtu.be/kVwX59mBjG4?si=UiTRjlBnhP2YdGQ7" target="_blank" class="boton">Video</a>
+							<a href="https://www.yamaha-motor.eu/es/es/ebike/urban/pdp/booster-easy-2023/?utm_source=GOOGLE&utm_medium=PAID_SEARCH&utm_campaign=2024_01_YMES_CENTRAL_EBIKE_ALLPRODUCTS_MULTIPLE_ECOMMERCE_ONGOING_SEARCH&utm_content=BOOSTEREASY&gad_source=1&gclid=Cj0KCQiAire5BhCNARIsAM53K1gD_hGos331OMAj5T7L8WHs2qWUpVx7qpdxas7jA2w3QBpwXvIx6WgaAoOlEALw_wcB" target="_blank" class="boton">La quiero</a>
+						</div>
+					</div>
+				</aside>
+				<section>
+					<div class="carrusel">
+						<div class="contenedor">
+							<div class="datos">
+								<img src="img2/logoyamaha2.png" alt="imagen"><h3>BOOSTER EASY</h3>
+							</div>
+						</div>
+						<div class="imagenes">
+							<img src="img2/booster1.png" alt="image1">
+							<img src="img2/booster2.png" alt="image2">
+							<img src="img2/booster3.png" alt="image3">
+							<img src="img2/booster4.png" alt="image4">
+						</div>
+					</div>
+				</section>
+			</div>
+			<div class="posicion-4">
+					<aside>
+						<div class="especificaciones">
+							<h2>MORO 07 30TH ANIVERSARY</h2>
+							<p>El exclusivo cuadro Dual Twin desarrollado con la tecnología 
+							de competición de Yamaha líder en su clase, cuenta con dos tubos 
+							simétricos superiores e inferiores para conseguir una rigidez 
+							finamente equilibrada que aporta seguridad con mucha capacidad 
+							de respuesta a la superficie. Por todo esto, 
+							sumado a los componentes de primera calidad 
+							—como la suspensión completa RockShox, los frenos Magura MT5 y 
+							los neumáticos Maxxis—, la MORO 07 está hecha para que te 
+							diviertas sin límites.
+							La última unidad motriz PW-X3 de Yamaha, que tiene la mejor 
+							relación par-peso de su clase, ofrece asistencia instantánea 
+							en cuanto empiezas a rodar gracias a la tecnología Zero Cadence, 
+							mientras que pedalear a más de 25 km/h es más fácil con el sistema 
+							de rueda libre especial. Y la minimalista Interface X permite 
+							conectar smartphones para disponer de comunicación, 
+							navegación y mucho más.</p> 
+							<<br/><br/><br/><br/><br/>
+							
+							<div class="botones-contaimer">
+								<a href="https://youtu.be/gR_Mrerewe4?si=4W9q3xdqG1gxTwJ-" target="_blank" class="boton">Video</a>
+								<a href="https://www.yamaha-motor.eu/es/es/ebike/mountain/pdp/moro-07-30th-anniversary-2023/" target="_blank" class="boton">La quiero</a>
+							</div>
+						</div>
+					</aside>
+					<section>
+						<div class="carrusel">
+							<div class="contenedor">
+								<div class="datos">
+									<img src="img2/logoyamaha2.png" alt="imagen"><h3>moro 07 30th aniversary</h3>
+								</div>
+							</div>
+							<div class="imagenes">
+								<img src="img2/moro071.png" alt="image1">
+								<img src="img2/moro072.png" alt="image2">
+								<img src="img2/moro073.png" alt="image3">
+								<img src="img2/moro074.png" alt="image4">
+							</div>
+						</div>
+					</section>
+			</div>
+			<div class="posicion-5">
+					<aside>
+						<div class="especificaciones">
+							<h2>RIVERSIDE 100E</h2><br/>
+							<p>Esta bici te permite explorar tus carriles bici 
+							favoritos con facilidad. La asistencia eléctrica ofrece 
+							una autonomía de hasta 70 km, para llegar más lejos.
+							Posición de conducción ligeramente elevada respecto a 
+							una bici todocamino clásica y sillín con inserciones de gel. 
+							La comodidad de la Riverside 100 E hará que quieras utilizar 
+							tu bici más a menudo.</p><br/>
+							<br/><br/><br/>
+							
+							
+							<div class="botones-contaimer">
+								<a href="https://youtu.be/mNa3UG_gH1o?si=1VaYXY82juUCF6AA" target="_blank" class="boton">Video</a>
+								<a href="https://www.decathlon.es/es/p/bicicleta-electrica-trekking-cuadro-bajo-riverside-100-e-azul/_/R-p-323626?mc=8577923&c=azul" target="_blank" class="boton">La quiero</a>
+							</div>
+						</div>
+					</aside>
+					<section>
+						<div class="carrusel">
+							<div class="contenedor">
+								<div class="datos">
+									<img src="img2/logodecatlon.png" alt="imagen"><h3>RIVERSIDE 100E</h3>
+								</div>
+							</div>
+							<div class="imagenes">
+								<img src="img2/riverside1.png" alt="image1">
+								<img src="img2/riverside2.png" alt="image2">
+								<img src="img2/riverside3.png" alt="image3">
+								<img src="img2/riverside4.png" alt="image4">
+							</div>
+						</div>
+					</section>
+			</div>
+			<div class="posicion-6">
+						<aside>
+							<div class="especificaciones">
+								<h2>EVERCROSS-EK 15</h2>
+								<p>EVERCROSS Bicicleta Eléctrica EK15 - 
+								Recorre más lejos y más rápido con nuestras 
+								bicicletas de litio: ligeras, eficientes y 
+								diseñadas para la carretera.
+								Elementos incluidos:
+
+								1x Candado para bicicleta
+								1x Bomba
+								1x Cargador
+								1x Herramienta 16 en 1
+								1x Manual de usuario
+								1x Guía de operaciones</p><br/>
+								<br/><br/><br/><br/>
+								
+								<div class="botones-contaimer">
+									<a href="https://youtu.be/ePkr4SLGuko?si=aidcjt-ii5ZBiXJy" target="_blank" class="boton">Video</a>
+									<a href="https://www.decathlon.es/es/p/mp/evercross/bicicleta-electrica-para-adultos-neumaticos-de-26-evercross-ek15-negro/_/R-p-3d783132-84c0-4405-a52b-ce6709af597b?mc=3d783132-84c0-4405-a52b-ce6709af597b_c4&c=blanco" target="_blank" class="boton">La quiero</a>
+								</div>
+							</div>
+						</aside>
+						<section>
+							<div class="carrusel">
+								<div class="contenedor">
+									<div class="datos">
+										<img src="img2/logodecatlon.png" alt="imagen"/><h3>EVERCROSS-EK 15</h3>
+									</div>
+								</div>
+								<div class="imagenes">
+									<img src="img2/evercross1.png" alt="image1">
+									<img src="img2/evercross2.png" alt="image2">
+									<img src="img2/evercross3.png" alt="image3">
+									<img src="img2/evercross4.png" alt="image4">
+								</div>
+							</div>
+						</section>
+			</div>
+			<div class="posicion-7">
+					<aside>
+						<div class="especificaciones">
+							<h2>DOMANE+ AL5 </h2><br/> 
+							<p>La Domane+ AL 5 es una e-bike de carretera ligera 
+							hecha de aluminio que ofrece las sensaciones de una 
+							verdadera bicicleta de carretera con la ventaja de 
+							la asistencia eléctrica. El sistema de asistencia al 
+							pedaleo HyDrive es intuitivo y ofrece una sensación 
+							natural permitiéndote mantener el ritmo de tus amigos, 
+							volar en los puertos, o rendir al máximo en los 
+							entrenamientos.</p><br/><br/>
+							
+							
+							<div class="botones-contaimer">
+								<a href="https://youtu.be/1NaEyWh5tck?si=cxR-XDrzEnkjaL0A" target="_blank" class="boton">Video</a>
+								<a href="https://mototropic.com/producto/domane-al-5-2025/" target="_blank" class="boton">La quiero</a>
+							</div>
+						</div>
+					</aside>
+					<section>
+						<div class="carrusel">
+							<div class="contenedor">
+								<div class="datos">
+									<img id="logo" src="img2/logotrek.png" alt="imagen"/><h3>DOMANE+ AL5</h3>
+								</div>
+							</div>
+							<div class="imagenes">
+								<img src="img2/domane1.png" alt="image1">
+								<img src="img2/domane2.png" alt="image2">
+								<img src="img2/domane1.png" alt="image3">
+								<img src="img2/domane2.png" alt="image4">
+							</div>
+						</div>
+					</section>
+			</div>
+			<div class="posicion-8">
+						<aside>
+							<div class="especificaciones">
+								<h2>EBIKE RT</h2> 
+								<p>La Yamaha Wabash RT es una bicicleta 
+								eléctrica versátil y estilizada que combina 
+								un diseño innovador con tecnología avanzada 
+								para ofrecer una experiencia de conducción 
+								suave y natural.</p><br/><br/><br/>
+								
+								
+								<div class="botones-contaimer">
+									<a href="https://youtu.be/eM-vGADulSU?si=FkFEWBA1puIHYDoc" target="_blank" class="boton">Video</a>
+									<a href="https://mototropic.com/producto/ebike-yamaha-wabash-rt/" target="_blank" class="boton">La quiero</a>
+								</div>
+							</div>
+						</aside>
+						<section>
+							<div class="carrusel">
+								<div class="contenedor">
+									<div class="datos">
+										<img src="img2/logoyamaha2.png" alt="imagen"><h3>EBIKE RT</h3>
+									</div>
+								</div>
+								<div class="imagenes">
+									<img src="img2/ebike1.png" alt="image1">
+									<img src="img2/ebike2.png" alt="image2">
+									<img src="img2/ebike1.png" alt="image3">
+									<img src="img2/ebike2.png" alt="image4">
+								</div>
+							</div>
+						</section>
+			</div>
+		<footer>
+			<div class="img_footer">
+				<img src="img2/tartanga.png" alt="tartanga">
+			</div>
+			<div class="insti">
+				<h3>Sobre Nosotros</h3>
+				<ul>
+					<li><a href="https://www.tartanga.eus/"target="_blank">Info.</a></li>
+					<li><a href="https://www.tartanga.eus/formacion/ciclos-formativos-de-grado-superior/desarrollo-de-aplicaciones-multiplataforma/"target="_blank">Curso</a></li>
+					<li><a href="https://www.tartanga.eus/#contacto"target="_blank">Contáctanos</a></li>
+				</ul>
+			</div>
+
+			<div class="social-media">
+				<h3>Síguenos</h3>
+				<a href="https://es-es.facebook.com/TartangaFP/" target="_blank">
+					<img src="img2/face.png" alt="Facebook">
+				</a>
+				<a href="https://www.instagram.com/fptartanga/#" target="_blank">
+					<img src="img2/insta.png" alt="Instagram">
+				</a>
+			</div>
+		</footer>
+	</div>
+	</body>
+
+ </body>
+</html>

@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif; /* Fuente general para el cuerpo */
+    margin: 0;
+    padding: 0;
+    background-color: black; /* Color de fondo para el body */
+}
+
+h2 {
+    text-align: center; /* Centra el título de segundo nivel */
+    margin-top: 20px;
+    color: #333; /* Color gris oscuro */
+}
+
+h3 {
+    margin: 10px 0;
+    color: white; /* Color blanco para el título */
+	
+}
+
+h4 {
+    margin: 10px 0;
+    color: #333; /* Color gris oscuro */
+}
+
+.tipos {
+    margin: 20px; /* Espacio alrededor de cada sección */
+}
+a {
+text-decoration:none;
+}
+.imglink {
+	display:flex;
+	align-content:center;
+	width: 100%; /* La imagen se adapta al ancho del enlace */
+    height: 100%; /* La imagen se adapta al alto del enlace */
+    display: block; /* Permite que el enlace se comporte como un bloque */
+}
+
+.imglink img {
+    width: 70%; /* La imagen se adapta al ancho del enlace */
+    height: auto; /* La imagen se adapta al alto del enlace */
+    object-fit: cover; /* Asegura que la imagen no se deforme */
+	margin-right: 15px; /* Espacio entre la imagen y el texto */
+}
+
+.cajades {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Asegura que los elementos tengan la misma altura */
+    background: linear-gradient(to top, #000000, #808080); /* Degradado de negro a gris */
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%; /* Ocupa todo el ancho del body */
+    max-width: none; /* Asegúrate de que no haya límite de ancho */
+    margin: 0 auto; /* Elimina el margen superior e inferior si no es necesario */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.descripcion {
+	background: linear-gradient(to bottom, #000000, #000092);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1; /* Ajusta el tamaño para ocupar espacio disponible */
+}
+
+.descripcion p {
+    margin: 15px 0;
+}
+
+/* Estilos generales para las secciones de categorías */
+.categoria {
+    margin-bottom: 40px; /* Espacio al final de cada categoría */
+    text-align: center; /* Centra el contenido de cada categoría */
+    position: relative; /* Posiciona el elemento relativamente para capas superiores */
+}
+
+
+
+/* Estilos de la cuadrícula de productos */
+.productos-grid {
+    display: flex; /* Diseño de flexbox para los productos */
+    justify-content: space-around; /* Distribuye los elementos de forma equitativa */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten en varias líneas */
+}
+
+.producto {
+    display: flex; /* Alinea imagen y texto horizontalmente */
+    align-items: center; /* Centra el contenido verticalmente */
+    flex: 0 0 45%; /* Controla el ancho de cada producto */
+    min-width: 400px;
+    border: 5px solid #ccc; /* Borde gris claro */
+    background-color:ligth-grey; /* Fondo blanco claro */
+	margin:5px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+	position: relative;
+}
+
+.producto-info {
+    display: flex;
+    flex-direction: column; /* Coloca texto en columna */
+    justify-content: center; /* Centra verticalmente el texto */
+    width: 100%;
+}
+
+
+
+.producto-info p {
+    margin: 7px 0;
+}
+
+.producto:hover {
+    transform: scale(1.05); /* Agranda el producto al pasar el ratón */
+}
+
+.producto h4 {
+    font-size: 18px;
+}
+
+.producto p {
+    font-size: 16px;
+    color: #666; /* Color de texto gris claro */
+}

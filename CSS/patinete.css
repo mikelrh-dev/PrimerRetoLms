@@ -1,0 +1,91 @@
+dody{
+	font-family:arial,sans-serif;
+	
+}
+
+
+.container{
+	display: flex;
+	flex-direction:column;
+}
+.posicion{
+	display: flex;
+}
+aside{
+	flex:2;
+	padding: 20px;
+}
+section{
+	flex: 2; /* Toma  partes del espacio */
+    padding: 20px
+}
+
+.especificaciones {
+	text-align: justify;
+	
+}
+h4{
+	text-indent:20px;
+	color:#007bff;
+}
+ h2 {
+	text-shadow: 2px 2px 4px #000000;
+	text-indent: 40px
+	 
+ }
+ .botones-container{
+	 display: flex;
+	 gap: 10px;
+ }
+ .boton{
+	 flex: 1;
+	 display: inline-block;
+	 padding: 15px 30px;
+	 font-size: 16px;
+	 color: white;
+	 background-color: #007bff;
+	 text-decoration: none;
+	 border-radius: 5px;
+	 text-align: center;
+	 transition: background-color 0,3s;
+ }
+ .boton{
+	 background-color: #0056b3;
+ }
+img{
+	max-width:650px;
+}
+.carrusel{
+	max-width:550px;
+	margin:auto;
+	overflow:hidden;
+	position:relative;
+	
+}
+.contenedor{
+	width: 250px;
+	padding: 20px;
+	background-color:transparent;
+	color: white;
+	text-shadow: 2px 2px 4px #000000;
+	text-align: left;
+}
+.imagenes{
+	display:flex;               /*se usa flex para alinear las imagenes*/
+	animation:slide 20s infinite;
+	flex:1;
+	
+}
+.imagenes img{
+	width:100%;
+	flex:0 0 100%;
+}
+@keyframes slide{                           /*La animación "slide" hace que un elemento se desplace hacia la izquierda en dos etapas:*/
+	 0% { transform: translateX(0); }
+    25% { transform: translateX(0); } /* Primera imagen visible */
+    26% { transform: translateX(-100%); } /* Segunda imagen */
+    50% { transform: translateX(-100%); } /* Segunda imagen visible */
+    51% { transform: translateX(-200%); } /* Tercera imagen */
+    75% { transform: translateX(-200%); } /* Tercera imagen visible */
+    76% { transform: translateX(-300%); } /* Cuarta imagen */
+    100% { transform: translateX(-300%); 

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" type="text/css" href="CSS/formulario.css">
+    <link rel="stylesheet" type="text/css" href="CSS/header.css">
+    <link rel="stylesheet" type="text/css" href="CSS/footer.css">
+    <link rel="icon" href="img2/icono2.png" type="image/png"/>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="img2/icono2 - copia.png" alt="Logo de la empresa">
+                <h5>EcoDrive</h5>
+            </div> 
+            <nav>
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="principal.html">Accesorios</a></li>
+                    <li><a href="motos.html">Motos</a></li>
+                    <li><a href="coches.html">Coches</a></li>
+                    <li><a href="patineta.html">Patinetes</a></li>
+                    <li><a href="bicis.html">Bicicletas</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="formulario">
+                <h1>Formulario de contacto</h1>
+                <h3>Escríbenos y en breve nos pondremos en contacto contigo</h3>		
+
+                <form action="your-backend-endpoint" method="POST">
+                    <p>
+                        <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+                        <input type="text" name="introducir_nombre" id="nombre" required placeholder="Escribe tu nombre">
+                    </p>
+
+                    <p>
+                        <label for="email">Email <span class="obligatorio">*</span></label>
+                        <input type="email" name="introducir_email" id="email" required placeholder="Escribe tu Email">
+                    </p>
+
+                    <p>
+                        <label for="telefono">Teléfono</label>									
+                        <input type="tel" name="introducir_telefono" id="telefono" placeholder="Escribe tu teléfono">
+                    </p>		
+
+                    <p>
+                        <label for="mensaje">Mensaje <span class="obligatorio">*</span></label>
+                        <textarea name="introducir_mensaje" id="mensaje" class="texto_mensaje" required placeholder="Deja aquí tu comentario..."></textarea> 
+                    </p>	  
+
+                    <button class="enviar" type="submit" name="enviar_formulario" id="enviar">Enviar</button>
+
+                    <p class="aviso"><span class="obligatorio"> * </span>los campos son obligatorios.</p>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <div class="img_footer">
+                <img src="img2/tartanga.png" alt="tartanga">
+            </div>
+            <div class="insti">
+                <h3>Sobre Nosotros</h3>
+                <ul>
+                    <li><a href="https://www.tartanga.eus/" target="_blank">Info.</a></li>
+                    <li><a href="https://www.tartanga.eus/formacion/ciclos-formativos-de-grado-superior/desarrollo-de-aplicaciones-multiplataforma/" target="_blank">Curso</a></li>
+                    <li><a href="https://www.tartanga.eus/#contacto" target="_blank">Contáctanos</a></li>
+                </ul>
+            </div>
+
+            <div class="social-media">
+                <h3>Síguenos</h3>
+                <a href="https://es-es.facebook.com/TartangaFP/" target="_blank">
+                    <img src="img2/face.png" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/fptartanga/#" target="_blank">
+                    <img src="img2/insta.png" alt="Instagram">
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
+

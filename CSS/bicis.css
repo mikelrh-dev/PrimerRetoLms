@@ -1,0 +1,149 @@
+
+dody{
+	 margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+	color: white;
+	
+}
+p{
+	 color: white;
+	text-shadow: 0px 0px 5px #d43256;
+}
+
+.container{
+	display: flex;
+	gap:100px;
+	flex-direction:column;
+	background-color: #000000;
+}
+.posicion-1{
+	display: flex;
+	background-image: 
+	url("../img2/fondobici.png");
+	  background-repeat: no-repeat;	  
+}
+.posicion-2{
+	display: flex;
+	background-image: 
+	url("../img2/fondocity4.png.png");
+	  background-repeat: no-repeat;
+}
+.posicion-3{
+	display: flex;
+	background-image: 
+	url("../img2/fondocity4.png.png");
+	  background-repeat: no-repeat;
+}
+.posicion-4{
+	display: flex;
+	background-image: 
+	url("../img2/fondobici3.png");
+	  background-repeat: no-repeat;
+}
+.posicion-5{
+	display: flex;
+	background-image: 
+	url("../img2/fondobici2.png");
+	  background-repeat: no-repeat;
+}
+.posicion-6{
+	display: flex;
+	background-image: 
+	url("../img2/fondocity4.png.png");
+	  background-repeat: no-repeat;
+}
+.posicion-7{
+	display: flex;
+	background-image: 
+	url("../img2/fondobici4.png");
+	 background-repeat: no-repeat;
+}
+.posicion-8{
+	display: flex;
+	background-image: 
+	url("../img2/fondobici4.png");
+	background-repeat: no-repeat;
+	  
+}
+
+aside{
+	flex:2;
+	padding: 20px;
+	background-color: rgba(0, 0, 0, 0.2);
+	
+}
+section{
+	
+	flex: 2; /* Toma  partes del espacio */
+    padding: 20px;
+	background-color: rgba(0, 0, 0, 0.2);
+	
+}
+
+.especificaciones {
+	text-align: justify;
+	
+}
+h4{
+	 color: white;
+	text-shadow: 0px 0px 5px #d43256;
+}
+ h2 {
+	 color: white;
+	text-shadow: 0px 0px 5px #d43256;
+	
+	 
+ }
+ 
+ .boton{
+	 flex: 1;
+	 display: inline-block;
+	 padding: 15px 30px;
+	 font-size: 16px;
+	 color: white;
+	 background-color: #007bff;
+	 text-decoration: none;
+	 border-radius: 5px;
+	 text-align: center;
+	 transition: background-color 0,3s;
+ }
+ .boton{
+	 background-color: #0056b3;
+ }
+
+.carrusel{
+	max-width:550px;
+	margin:auto;
+	overflow:hidden;
+	position:relative;
+	
+}
+.contenedor{
+	width: 250px;
+	padding: 20px;
+	background-color:transparent;
+	color: white;
+	text-shadow: 2px 2px 4px #000000;
+	text-align: left;
+}
+.imagenes{
+	display:flex;               /*se usa flex para alinear las imagenes*/
+	animation:slide 20s infinite;
+	flex:1;
+	
+}
+.imagenes img{
+	width:100%;
+	flex:0 0 100%;
+}
+@keyframes slide{                           /*La animación "slide" hace que un elemento se desplace hacia la izquierda en dos etapas:*/
+	 0% { transform: translateX(0); }
+    25% { transform: translateX(0); } /* Primera imagen visible */
+    26% { transform: translateX(-100%); } /* Segunda imagen */
+    50% { transform: translateX(-100%); } /* Segunda imagen visible */
+    51% { transform: translateX(-200%); } /* Tercera imagen */
+    75% { transform: translateX(-200%); } /* Tercera imagen visible */
+    76% { transform: translateX(-300%); } /* Cuarta imagen */
+    100% { transform: translateX(-300%); 
+}

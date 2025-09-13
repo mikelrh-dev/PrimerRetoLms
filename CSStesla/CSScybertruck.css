@@ -1,0 +1,148 @@
+body {
+    background-image: url("../imagenescoche/cybertruck/fondonegro.jpg"); 
+    margin: 0;
+    color: white; 
+    background-repeat: repeat; /* Repite la imagen de fondo  */
+
+}
+ul.a {
+  list-style-type: circle; /* Circulos en la lista */
+
+}
+
+.introduccion {
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo semitransparente y negro */
+	padding: 20px; /* El espaciado interno */
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra alrededor del contenedor */
+}
+
+.cybertruck {
+    background-image: url("../imagenescoche/cybertruck/cybertruckjpg.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    width: 100%; /* usa todo el ancho de pantalla */
+    height: auto; /* ajusta la imagen altura  */
+}
+
+.teslaModel3 {
+    background-image: url("../imagenescoche/teslamodel3/teslafondo.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    width: 100%; /* usa todo el ancho de pantalla */
+    height: auto; /* ajusta la imagen altura  */
+    background-size: cover;
+}
+
+.taycan {
+    background-image: url("../imagenescoche/porchetaycan/porchetaycantriple.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    background-size: contain; /* ajusta imagen tamaño contenedor */
+    background-size: cover; /* cubre todo el area */
+    width: 100%; /* usa todo el ancho de pantalla */
+}
+
+.lucidsapphire {
+    background-image: url("../imagenescoche/lucidsapphire/sapphirefondo.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    background-size: contain; 
+    background-size: cover; /* cubre todo el area */
+    width: 100%; /* usa todo el ancho de pantalla */
+}
+
+.bmwi7 {
+    background-image: url("../imagenescoche/BMWi7/bmwi7fondo2.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    width: 100%; /* usa todo el ancho de pantalla */
+    height: auto; /* ajusta la imagen altura  */
+}
+
+.audietronGT {
+    background-image: url("../imagenescoche/audietron/audifondo.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    width: 100%; /* usa todo el ancho de pantalla */
+    height: auto; /* ajusta la imagen altura  */
+}
+
+.rivianR1S {
+    background-image: url("../imagenescoche/rivianr1s/rivianblack.jpg"); 
+    background-position: center; /* Centra imagen */
+    background-repeat: no-repeat;/* hace que no se repita */ 
+    width: 100%; /* usa todo el ancho de pantalla */
+    height: auto; /* ajusta la imagen altura  */
+    background-size: cover;
+}
+
+.nioET7 {
+    background-image: url("../imagenescoche/nio/niofondo.jpg"); 
+    background-position: center;/* Centra imagen */
+    background-repeat: no-repeat; /* hace que no se repita */
+    width: 100%; /* usa todo el ancho de pantalla */
+    height: auto; /* ajusta la imagen altura  */
+    background-size: cover;
+}
+
+.video-container {
+    flex: 0 0 50%;  /* Ocupa el 50% del espacio disponible*/
+}
+
+.video-container video {
+    max-width: 100%; /*el video no ocupa más del ancho disponible*/
+    height: auto; 
+}
+
+.caracteristicas {
+    flex: 0 0 45%; /*ocupa el 45% del espacio*/
+    max-width: 500px; 
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7); /* Para definir el color del fondo*/
+    border-radius: 8px;
+}
+
+section {
+    margin-top: 150px; /* margen por arriba*/
+}
+
+body, html { 
+    margin: 0;  /* Sin margen*/
+    padding: 0;	/* Sin relleno */
+    font-family: Arial, sans-serif; /* Tipo letra */
+	height: 100%; /* Ocupa toda la altura de la ventana */
+}
+
+
+
+.comprar-boton {
+    display: inline-block;
+    background-color: #ff0000; /* Color fondo rojo*/
+    color: white; /* color texto*/
+    padding: 10px 15px; 
+    text-decoration: none; /*quita decoracion de texto*/
+    border-radius: 5px; /* Redondea los bordes*/
+    margin-top: 10px; /* Margen arriba*/
+	text-align: center;	/* Centra texto */
+}
+
+.comprar-boton:hover {
+    background-color: #e03b00; /* color entre rojo oscuro y naranja*/
+}
+
+.position-caracteristicas {
+    display: flex;
+    align-items: flex-start; /* alinea al principio*/
+    justify-content: space-between; /* espacio entre los elementos */
+    gap: 10px;	/* separacion entre elementos */
+    margin: auto;
+}
+
+.imagencompra {
+    align-self: flex-end; /* alinea al final*/
+    width: 30%; /* ancho del 30% del contenedor*/
+    margin-left: 20px; /* margen a la izquierda */
+    text-align: right; /* Texto a la derecha */
+}
+

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta charset="UTF-8">
+    <title>Patinetes</title> 
+    <link rel="stylesheet" href="CSS/patinete.css">
+	<link rel="stylesheet" href="CSS/footer.css">
+	  <link rel="stylesheet" href="CSS/header.css">
+</head> 
+
+<body> 
+	<header>
+				<div class="logo">
+					<a href="inicio.html">
+						<img src="img2/icono2 - copia.png" alt="Logo de la empresa"><h5>EcoDrive</h5>
+					</a>
+				</div> 
+				<nav>
+					<ul>
+						<li><a href="inicio.html">Inicio</a></li>
+						<li><a href="principal.html">Accesorios</a></li>
+						<li><a href="motos.html">Motos</a></li>
+						<li><a href="coches.html">Coches</a></li>
+						<li><a href="bicis.html">Bicicletas</a></li>
+					</ul>
+				</nav>
+				<div class="formulario">
+					<div class="boton-contaimer">
+							<a href="formulario.html" class="boton"> Más info.</a>		
+					</div>
+				</div>
+		</header>
+    <aside>
+        <section>
+            <div class="carrusel">
+                <div class="contenedor">
+                    <div class="datos">
+                        <div class="row">
+                            <div class="especificaciones">
+                                <h2>CAMTOP Patinete Eléctrico</h2>
+                                <p>Contamos con un equipo de servicio postventa profesional en Europa, puede estar seguro de comprar y usar.</p>
+
+                                <h4>Motor</h4>
+                                <p>Motor Dual (Doble motor): 1200W (uno en cada rueda): total de 2400W de potencia.</p>
+
+                                <h4>Ruedas</h4>
+                                <p>Ruedas todoterreno de 11 pulgadas. Neumáticos de vacío de 11 pulgadas.</p>
+                                
+                                <div class="imagenes">
+                                    <img src="imgreto/Camtop01.jpg" alt="Imagen 1 del patinete CAMTOP">
+                                    <img src="imgreto/Camtop02.jpg" alt="Imagen 2 del patinete CAMTOP">
+                                    <img src="imgreto/Camtop03.jpg" alt="Imagen 3 del patinete CAMTOP">
+                                    <img src="imgreto/Camtop04.jpg" alt="Imagen 4 del patinete CAMTOP">
+                                </div>
+
+                                <div class="botones-container">
+                                    <a href="https://www.amazon.es/CAMTOP-Patinetes-Electricos-Neum%C3%A1ticos-Todoterreno/dp/B08JVJVKHC" class="boton">Lo Quiero</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </aside>
+
+        <aside>
+            <section>
+                <div class="carrusel">
+                    <div class="contenedor">
+                        <div class="datos">
+                            <div class="row">
+                                <div class="especificaciones">
+								
+                                    <h2>Xiaomi Mi Electric Scooter Pro 2</h2>
+									
+                                    <p>Trayectos largos en entornos urbanos. El Scooter Pro tiene buena potencia para subir colinas suaves y moverse con facilidad en caminos urbanos.</p>
+
+                                    <h4>Ruedas</h4>
+                                    <p>Permiten absorber mejor los impactos en superficies irregulares en comparación con las ruedas sólidas.</p>
+
+                                    <h4>Motor</h4>
+                                    <p>La autonomía máxima del Pro 2 puede llegar a 45 km con una carga completa, dependiendo de factores como el peso del usuario, el tipo de terreno y el estilo de conducción.</p>
+
+                                    <h4>Velocidad máxima</h4>
+                                    <p>El patinete alcanza una velocidad máxima de 25 km/h, que es el límite legal en muchas ciudades para el uso de patinetes eléctricos en la vía pública.</p>
+
+                                    <div class="imagenes">
+                                        <img src="imgreto/Xiomi11.jpeg" alt="Imagen 1">
+										<img src="imgreto/Xiomi000.jpeg" alt="Imagen 2">
+										<img src="imgreto/Xiomi44.jpeg" alt="Imagen 3">  
+									</div>
+									
+									<div class="botones-container">
+										 <a href="https://www.mi.com/es/product/mi-electric-scooter-3/" class="boton">La quiero</a>
+                                         
+									</div>										
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>	
+		</aside>	
+	 </body>
+	<aside>
+            <section>
+                <div class="carrusel">
+                    <div class="contenedor">
+                        <div class="datos">
+                            <div class="row">
+                                <div class="especificaciones">
+								
+                                    <h2> E-Twow Booster</h2>
+									
+                                    <p> Es un patinete eléctrico bastante popular, especialmente por su relación entre rendimiento, 
+										tamaño compacto y diseño eficiente.</p>
+
+                                    <h4>Ruedas</h4>
+                                    <p> Ruedas de 8 pulgadas (neumáticas) que proporcionan una conducción suave sobre superficies urbanas.
+										Cuenta con suspensión delantera y trasera, lo que mejora la comodidad al andar, especialmente en calles irregulares.</p>
+
+                                    <h4>Motor</h4>
+                                    <p> Potencia 500W (motor sin escobillas).
+										Permite alcanzar una velocidad máxima de hasta 35 km/h (dependiendo del peso del conductor, terreno y condiciones).
+										Proporciona una aceleración rápida y eficiente, ideal para trayectos urbanos.</p>
+
+                                    <h4>Velocidad máxima</h4>
+                                    <p> Hasta 35 km/h, lo cual es adecuado para trayectos urbanos rápidos.</p>
+
+                                    <div class="imagenes">
+									
+                                        <img src="imgreto/Etwo.jpg" alt="Imagen 1">
+										<img src="imgreto/ETwo01.jpg" alt="Imagen 1 del patinete ETwo" <img="" <="" div="">
+										<img src="imgreto/Etwo01.jpg" alt="Imagen 3">
+										
+									</div>
+									
+									<div class="botones-container">
+										 <a href="https://www.etwow.es/producte/patinete-electrico-booster-s/" class="boton">La quiero</a>
+                                         
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>	
+		</aside>						
+	</body>
+	<aside>
+            <section>
+                <div class="carrusel">
+                    <div class="contenedor">
+                        <div class="datos">
+                            <div class="row">
+                                <div class="especificaciones">
+								
+                                    <h2>Cecotec Serie A</h2>
+									
+                                    <p> El Cecotec Bongo Serie A tiene un nivel de resistencia al agua IP54, 
+									lo que lo hace resistente a las salpicaduras y la lluvia ligera. </p>
+
+                                    <h4>Ruedas</h4>
+                                    <p> Este modelo tiene ruedas de 8,5 pulgadas, que son neumáticas, 
+									lo que ayuda a amortiguar los impactos y proporcionar una conducción más cómoda en calles urbanas.</p>
+
+									<h4>Motor</h4>
+                                    <p> El Cecotec Serie A 3000 está equipado con un motor de 350W, 
+									    lo que le da una potencia suficiente para trayectos urbanos en superficies pavimentadas.</p>
+
+									<h4>Velocidad máxima</h4>
+                                    <p> La velocidad máxima es de 25 km/h, que es el límite legal en muchos países para los patinetes eléctricos en la vía pública.</p>
+
+									<div class="imagenes">
+									
+                                        <img src="imgreto/ceco01.jpg" alt="Imagen 1">
+										<img src="imgreto/cecotecbongo03.jpg" alt="Imagen 1 del patinete ETwo">
+										<img src="imgreto/cecotecbongo04.jpg" alt="Imagen 3">
+										
+									</div>
+									
+									<div class="botones-container">
+										 <a href="https://cecotec.es/es/patinetes-electricos/bongo-serie-a-max-45-connected" class="boton">La quiero</a>
+                                         
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>	
+		</aside>
+		<footer>
+			<div class="img_footer">
+				<img src="img2/tartanga.png" alt="tartanga">
+			</div>
+			<div class="insti">
+				<h3>Sobre Nosotros</h3>
+				<ul>
+					<li><a href="https://www.tartanga.eus/"target="_blank">Info.</a></li>
+					<li><a href="https://www.tartanga.eus/formacion/ciclos-formativos-de-grado-superior/desarrollo-de-aplicaciones-multiplataforma/"target="_blank">Curso</a></li>
+					<li><a href="https://www.tartanga.eus/#contacto"target="_blank">Contáctanos</a></li>
+				</ul>
+			</div>
+
+			<div class="social-media">
+				<h3>Síguenos</h3>
+				<a href="https://es-es.facebook.com/TartangaFP/" target="_blank">
+					<img src="img2/face.png" alt="Facebook">
+				</a>
+				<a href="https://www.instagram.com/fptartanga/#" target="_blank">
+					<img src="img2/insta.png" alt="Instagram">
+				</a>
+			</div>
+		</footer>
+	</body>
+</html>
